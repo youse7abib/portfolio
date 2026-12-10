@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Image editor — Yousef Habib</title>
+<meta name="description" content="A browser image editor: load a photo, move seven sliders, download the result. No canvas pixel work, no dependencies, no server." />
+<link rel="canonical" href="https://7abib.xyz/work/photo-editor/" />
+<meta name="theme-color" content="#070908" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Yousef Habib" />
+<meta property="og:title" content="Image editor — Yousef Habib" />
+<meta property="og:description" content="A browser image editor: load a photo, move seven sliders, download the result. No canvas pixel work, no dependencies, no server." />
+<meta property="og:url" content="https://7abib.xyz/work/photo-editor/" />
+<meta property="og:image" content="https://7abib.xyz/assets/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Image editor — Yousef Habib" />
+<meta name="twitter:description" content="A browser image editor: load a photo, move seven sliders, download the result. No canvas pixel work, no dependencies, no server." />
+<meta name="twitter:image" content="https://7abib.xyz/assets/img/og.jpg" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="alternate icon" href="/assets/icon/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/icon/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/jetbrains-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="Yousef Habib, home">
+      <span class="brand-mark">YH</span>
+      <span class="brand-name">Yousef Habib</span>
+    </a>
+    <nav class="nav" aria-label="Pages">
+        <a href="/about/">About</a>
+        <a href="/skills/">Skills</a>
+        <a href="/work/" aria-current="page">Work</a>
+        <a href="/experience/">Experience</a>
+        <a href="/achievements/">Achievements</a>
+        <a href="/contact/">Contact</a>
+    </nav>
+    <div class="top-end">
+      <a class="cv" href="mailto:yousef7abib2008@gmail.com?subject=CV%20request">CV</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Pages, mobile">
+    <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/skills/">Skills</a></li>
+          <li><a href="/work/" aria-current="page">Work</a></li>
+          <li><a href="/experience/">Experience</a></li>
+          <li><a href="/achievements/">Achievements</a></li>
+          <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<nav class="crumbs mono" aria-label="Breadcrumb">
+  <div class="wrap">
+    <a href="/">Home</a><span aria-hidden="true">/</span><a href="/work/">Work</a><span aria-hidden="true">/</span><span aria-current="page">Image editor</span>
+  </div>
+</nav>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="page-eyebrow mono"><span class="live" aria-hidden="true"></span>Web application · 2025</p>
+    <h1 class="page-title">Image editor</h1>
+    <p class="page-lede">A browser image editor: load a photo, move seven sliders, download the result. No canvas pixel work, no dependencies, no server.</p>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+<figure class="pfig">
+  <img src="/assets/img/work-photo.jpg" width="1100" height="687" alt="The photo editor interface: an upload area next to sliders for saturation, contrast, brightness, sepia, grayscale, blur and hue" loading="lazy" />
+</figure>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="cols">
+      <div class="prose-lg">
+        <p>The whole editor is a file input, an image element and a handful of range inputs. Saturation, contrast, brightness, sepia, grayscale, blur and hue rotation are applied through CSS filters, so the preview updates as you drag instead of on a render pass.</p>
+        <p>It was a deliberate constraint: I wanted to know how far CSS filters go before you need canvas pixel work. It turns out they go far enough for everything on this list.</p>
+        <div class="linkrow">
+          <a href="https://github.com/youse7abib/photo-editor" target="_blank" rel="noopener noreferrer">Repository<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3v4.5" /></svg></a>
+          <a href="https://youse7abib.github.io/photo-editor/" target="_blank" rel="noopener noreferrer">Live site<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3v4.5" /></svg></a>
+        </div>
+      </div>
+    <aside class="side">
+      <div class="side-box">
+        <h3>Project facts</h3>
+        <dl>
+        <div><dt>Role</dt><dd>Independent build</dd></div>
+        <div><dt>When</dt><dd>2025</dd></div>
+        <div><dt>Stack</dt><dd>HTML, CSS, vanilla JavaScript, CSS filters</dd></div>
+        </dl>
+      </div>
+    </aside>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">02</span>
+      <h2>What it does</h2>
+    </div>
+    <div class="prose-lg">
+        <ul>
+          <li>Loads an image from disk into the preview area.</li>
+          <li>Seven controls: saturation, contrast, brightness, sepia, grayscale, blur and hue rotation.</li>
+          <li>Live preview while dragging, because the filter string is rewritten on input.</li>
+          <li>Download the edited image, or reset everything back to the original.</li>
+        </ul>
+        <p>The trade-off of doing it this way: the download path has to reapply the filter to a canvas, and very large photos will not preview as smoothly as a small one. For a tool this size that is the right trade.</p>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="pager">
+      <a class="prev" href="/work/dashboard/">
+        <span class="mono">Previous project</span>
+        <span class="pg-title">Dashboard</span>
+      </a>
+      <a class="next" href="/work/astronomy-club/">
+        <span class="mono">Next project</span>
+        <span class="pg-title">Astronomy Club site</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="/" aria-label="Yousef Habib, home"><span class="brand-mark">YH</span><span class="brand-name">Yousef Habib</span></a>
+      <p>Software, systems and security. Grade 12 at STEM High School for Boys, 6th of October, Egypt.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/about/">About</a>
+      <a href="/skills/">Skills</a>
+      <a href="/work/">Work</a>
+      <a href="/experience/">Experience</a>
+      <a href="/achievements/">Achievements</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="foot-meta">
+      <span class="mono clock" data-clock>--:-- CAIRO</span>
+      <span>&copy; 2026 Yousef Habib</span>
+      <a class="mono" href="mailto:yousef7abib2008@gmail.com">yousef7abib2008@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/assets/main.js"></script>
+</body>
+</html>

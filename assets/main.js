@@ -30,30 +30,37 @@ if (items.length && !reduce) {
 }
 
 const revealTargets = document.querySelectorAll(
-  '.sec-head, .prose p, .facts, .card, .role, .awards li, .skills li, .contact-body'
+  '.block-head, .prose-lg p, .prose-lg ul, .pcard, .tl-item, .skill-row, .skill-group-head, .navmap a, .now-list article, .side-box, .pfig, .callout, .numrow, .band-in div, .page-head .wrap > *, .contact-body, .pager a'
 );
 if (!reduce && 'IntersectionObserver' in window) {
-  revealTargets.forEach((el) => el.classList.add('reveal'));
   const ro = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); }
     });
   }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
-  revealTargets.forEach((el) => ro.observe(el));
+  revealTargets.forEach((el) => {
+    el.classList.add('reveal');
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight * 0.95 && r.bottom > -40) {
+      requestAnimationFrame(() => el.classList.add('in'));
+    } else {
+      ro.observe(el);
+    }
+  });
 }
 
-const sections = [...document.querySelectorAll('section[id]')];
-const navLinks = new Map([...document.querySelectorAll('.nav a')].map((a) => [a.getAttribute('href').slice(1), a]));
-if ('IntersectionObserver' in window && sections.length) {
-  const so = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (!e.isIntersecting) return;
-      navLinks.forEach((a) => a.classList.remove('is-active'));
-      const a = navLinks.get(e.target.id);
-      if (a) a.classList.add('is-active');
-    });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  sections.forEach((s) => so.observe(s));
+const menuBtn = document.querySelector('.menu-btn');
+const mnav = document.getElementById('mnav');
+if (menuBtn && mnav) {
+  const setMenu = (open) => {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    mnav.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+  mnav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 820) setMenu(false); });
 }
 
 
@@ -421,9 +428,11 @@ function initScene() {
   }
 }
 
-try {
-  initScene();
-} catch (err) {
-  canvas.style.display = 'none';
-  console.warn('scene unavailable', err);
+if (canvas) {
+  try {
+    initScene();
+  } catch (err) {
+    canvas.style.display = 'none';
+    console.warn('scene unavailable', err);
+  }
 }

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EYCC CTF platform — Yousef Habib</title>
+<meta name="description" content="The competition platform behind the Egyptian Youth Cybersecurity Competition: 710 registrations, 66 teams and 27 governorates competing on infrastructure I customised, deployed and kept alive." />
+<link rel="canonical" href="https://7abib.xyz/work/eycc/" />
+<meta name="theme-color" content="#070908" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Yousef Habib" />
+<meta property="og:title" content="EYCC CTF platform — Yousef Habib" />
+<meta property="og:description" content="The competition platform behind the Egyptian Youth Cybersecurity Competition: 710 registrations, 66 teams and 27 governorates competing on infrastructure I customised, deployed and kept alive." />
+<meta property="og:url" content="https://7abib.xyz/work/eycc/" />
+<meta property="og:image" content="https://7abib.xyz/assets/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="EYCC CTF platform — Yousef Habib" />
+<meta name="twitter:description" content="The competition platform behind the Egyptian Youth Cybersecurity Competition: 710 registrations, 66 teams and 27 governorates competing on infrastructure I customised, deployed and kept alive." />
+<meta name="twitter:image" content="https://7abib.xyz/assets/img/og.jpg" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="alternate icon" href="/assets/icon/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/icon/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/jetbrains-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="Yousef Habib, home">
+      <span class="brand-mark">YH</span>
+      <span class="brand-name">Yousef Habib</span>
+    </a>
+    <nav class="nav" aria-label="Pages">
+        <a href="/about/">About</a>
+        <a href="/skills/">Skills</a>
+        <a href="/work/" aria-current="page">Work</a>
+        <a href="/experience/">Experience</a>
+        <a href="/achievements/">Achievements</a>
+        <a href="/contact/">Contact</a>
+    </nav>
+    <div class="top-end">
+      <a class="cv" href="mailto:yousef7abib2008@gmail.com?subject=CV%20request">CV</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Pages, mobile">
+    <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/skills/">Skills</a></li>
+          <li><a href="/work/" aria-current="page">Work</a></li>
+          <li><a href="/experience/">Experience</a></li>
+          <li><a href="/achievements/">Achievements</a></li>
+          <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<nav class="crumbs mono" aria-label="Breadcrumb">
+  <div class="wrap">
+    <a href="/">Home</a><span aria-hidden="true">/</span><a href="/work/">Work</a><span aria-hidden="true">/</span><span aria-current="page">EYCC CTF platform</span>
+  </div>
+</nav>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="page-eyebrow mono"><span class="live" aria-hidden="true"></span>Competition infrastructure · 2026</p>
+    <h1 class="page-title">EYCC CTF platform</h1>
+    <p class="page-lede">The competition platform behind the Egyptian Youth Cybersecurity Competition: 710 registrations, 66 teams and 27 governorates competing on infrastructure I customised, deployed and kept alive.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="cols">
+      <div class="prose-lg">
+        <p>The Egyptian Youth Cybersecurity Competition ran at Nile University with a twenty-person organising team, fifteen of them technical and five on design and communication. I was the main organiser and team lead: the competition itself, the people running it, and the platform everyone competed on.</p>
+        <p>The platform work was the part I could not hand off. CTFd needed customising, plugins needed writing and integrating, challenges needed to be loaded and organised, and the whole thing needed to survive a national event without falling over. When something broke during the run, it was mine to fix.</p>
+        <p>Seventy challenges ran across the competition, forty online and thirty onsite.</p>
+
+      </div>
+    <aside class="side">
+      <div class="side-box">
+        <h3>Project facts</h3>
+        <dl>
+        <div><dt>Role</dt><dd>Main organizer and team lead</dd></div>
+        <div><dt>When</dt><dd>2026</dd></div>
+        <div><dt>Host</dt><dd>Nile University</dd></div>
+        <div><dt>Team</dt><dd>20 people: 15 technical, 5 design and communication</dd></div>
+        <div><dt>Stack</dt><dd>CTFd, Python, Docker, Linux</dd></div>
+        </dl>
+      </div>
+    </aside>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">02</span>
+      <h2>What the work involved</h2>
+    </div>
+    <div class="prose-lg">
+        <table class="spec">
+          <caption>Responsibilities</caption>
+          <tbody>
+            <tr><th scope="row">Platform</th><td>CTFd customisation: themes, scoring behaviour, and the changes a competition needs that the stock install does not ship with.</td></tr>
+            <tr><th scope="row">Plugins</th><td>Developing and integrating plugins into the platform, including the pieces that handled registration and challenge delivery.</td></tr>
+            <tr><th scope="row">Deployment</th><td>Standing the platform up, keeping it maintained through the event, and troubleshooting live issues while teams were competing.</td></tr>
+            <tr><th scope="row">Challenges</th><td>Helping develop and organise the challenge set, and getting it loaded, tested and ready for both the online and onsite rounds.</td></tr>
+            <tr><th scope="row">Accounts</th><td>Email functionality and password-reset workflows, which break quietly and lock people out at the worst moment.</td></tr>
+            <tr><th scope="row">Team</th><td>Leading the organising team and coordinating the technical and non-technical sides against the same schedule.</td></tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">03</span>
+      <h2>The numbers</h2>
+    </div>
+    <div class="prose-lg">
+        <div class="numrow">
+          <div><span class="num">710</span><span class="mono">Registrations</span></div>
+          <div><span class="num">66</span><span class="mono">Teams</span></div>
+          <div><span class="num">27</span><span class="mono">Governorates</span></div>
+          <div><span class="num">70</span><span class="mono">Challenges</span></div>
+          <div><span class="num">20</span><span class="mono">Organisers</span></div>
+        </div>
+        <p style="margin-top:22px">Forty of the challenges ran online and thirty onsite. The event involved partnerships and prize contributions from cybersecurity training and certification providers.</p>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">04</span>
+      <h2>What is public</h2>
+    </div>
+    <div class="prose-lg">
+        <p>Not much, and that is on purpose. The platform was an internal deployment for the event, so there is no demo link to click and no public repository. What I can show is the shape of the work: the customisation, the plugins, the deployment and the numbers it carried.</p>
+        <p>No financial figures are published here. Sponsorship and prize contributions came from partner organisations, and claiming I personally secured them would be wrong.</p>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="pager">
+      <a class="prev" href="/work/aegis/">
+        <span class="mono">Previous project</span>
+        <span class="pg-title">AEGIS AI</span>
+      </a>
+      <a class="next" href="/work/flora-byte/">
+        <span class="mono">Next project</span>
+        <span class="pg-title">FloraByte greenhouse</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="/" aria-label="Yousef Habib, home"><span class="brand-mark">YH</span><span class="brand-name">Yousef Habib</span></a>
+      <p>Software, systems and security. Grade 12 at STEM High School for Boys, 6th of October, Egypt.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/about/">About</a>
+      <a href="/skills/">Skills</a>
+      <a href="/work/">Work</a>
+      <a href="/experience/">Experience</a>
+      <a href="/achievements/">Achievements</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="foot-meta">
+      <span class="mono clock" data-clock>--:-- CAIRO</span>
+      <span>&copy; 2026 Yousef Habib</span>
+      <a class="mono" href="mailto:yousef7abib2008@gmail.com">yousef7abib2008@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/assets/main.js"></script>
+</body>
+</html>

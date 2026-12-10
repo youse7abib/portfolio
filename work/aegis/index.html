@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AEGIS AI — Yousef Habib</title>
+<meta name="description" content="An exam-integrity monitor that runs on a live camera feed: it tracks each candidate in frame and flags a phone in hand, a head turned away from the paper, or a second person in a remote exam room." />
+<link rel="canonical" href="https://7abib.xyz/work/aegis/" />
+<meta name="theme-color" content="#070908" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Yousef Habib" />
+<meta property="og:title" content="AEGIS AI — Yousef Habib" />
+<meta property="og:description" content="An exam-integrity monitor that runs on a live camera feed: it tracks each candidate in frame and flags a phone in hand, a head turned away from the paper, or a second person in a remote exam room." />
+<meta property="og:url" content="https://7abib.xyz/work/aegis/" />
+<meta property="og:image" content="https://7abib.xyz/assets/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AEGIS AI — Yousef Habib" />
+<meta name="twitter:description" content="An exam-integrity monitor that runs on a live camera feed: it tracks each candidate in frame and flags a phone in hand, a head turned away from the paper, or a second person in a remote exam room." />
+<meta name="twitter:image" content="https://7abib.xyz/assets/img/og.jpg" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="alternate icon" href="/assets/icon/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/icon/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/jetbrains-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="Yousef Habib, home">
+      <span class="brand-mark">YH</span>
+      <span class="brand-name">Yousef Habib</span>
+    </a>
+    <nav class="nav" aria-label="Pages">
+        <a href="/about/">About</a>
+        <a href="/skills/">Skills</a>
+        <a href="/work/" aria-current="page">Work</a>
+        <a href="/experience/">Experience</a>
+        <a href="/achievements/">Achievements</a>
+        <a href="/contact/">Contact</a>
+    </nav>
+    <div class="top-end">
+      <a class="cv" href="mailto:yousef7abib2008@gmail.com?subject=CV%20request">CV</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Pages, mobile">
+    <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/skills/">Skills</a></li>
+          <li><a href="/work/" aria-current="page">Work</a></li>
+          <li><a href="/experience/">Experience</a></li>
+          <li><a href="/achievements/">Achievements</a></li>
+          <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<nav class="crumbs mono" aria-label="Breadcrumb">
+  <div class="wrap">
+    <a href="/">Home</a><span aria-hidden="true">/</span><a href="/work/">Work</a><span aria-hidden="true">/</span><span aria-current="page">AEGIS AI</span>
+  </div>
+</nav>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="page-eyebrow mono"><span class="live" aria-hidden="true"></span>Applied computer vision · 2026</p>
+    <h1 class="page-title">AEGIS AI</h1>
+    <p class="page-lede">An exam-integrity monitor that runs on a live camera feed: it tracks each candidate in frame and flags a phone in hand, a head turned away from the paper, or a second person in a remote exam room.</p>
+    <div class="callout"><span class="mono">Built on</span><p>AEGIS is built on an MIT-licensed project by Shashank Jangid. The detection, pose, tracking and rules engine are his work. The live application, dashboard and alerting are mine.</p></div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+<figure class="pfig">
+  <img src="/assets/img/work-aegis.jpg" width="1200" height="750" alt="The AEGIS AI project poster: the STEM Egypt logo, the three team names, the project title and a keyword strip over a circuit-board graphic" loading="lazy" class="poster" />
+</figure>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="cols">
+      <div class="prose-lg">
+        <p>AEGIS started as a school engineering project and became the piece of software I have spent the most hours on. The brief was narrow on purpose: a camera watches an exam room, and the system raises a timestamped incident when something an invigilator would notice happens. It surfaces evidence for a person to review. It does not accuse anyone on its own.</p>
+        <p>The detection work is not mine. AEGIS is built on <a href="https://github.com/ShashankJangid/ai-exam-surveillance" target="_blank" rel="noopener noreferrer">Shashank Jangid's ai-exam-surveillance</a>, an MIT-licensed project that already does YOLOv8 object detection, head-pose estimation against a per-candidate baseline, tracking between frames, and the rules engine that turns raw detections into timestamped incidents. I kept the licence in place and left those files as they were.</p>
+        <p>What I built is the part that makes it usable in a real room: a live application on top of that pipeline, with its own dashboard, its own device handling and its own alerting.</p>
+        <div class="linkrow">
+          <a href="https://github.com/youse7abib/aegis" target="_blank" rel="noopener noreferrer">Repository<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3v4.5" /></svg></a>
+        </div>
+      </div>
+    <aside class="side">
+      <div class="side-box">
+        <h3>Project facts</h3>
+        <dl>
+        <div><dt>Role</dt><dd>Live application and dashboard. Written work is team work.</dd></div>
+        <div><dt>When</dt><dd>2026</dd></div>
+        <div><dt>Course</dt><dd>Grade 11 engineering project</dd></div>
+        <div><dt>Team</dt><dd>Ahmed Anwar, Omar Mahmoud and me</dd></div>
+        <div><dt>Stack</dt><dd>Python, YOLOv8, YOLOv8-pose, OpenCV, Gradio, Telegram Bot API</dd></div>
+        </dl>
+      </div>
+    </aside>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">02</span>
+      <h2>What I added</h2>
+    </div>
+    <div class="prose-lg">
+        <ul>
+          <li><code>live_app.py</code>, the live dashboard: browser webcam frames stream straight into the pipeline, with the annotated output next to the raw feed.</li>
+          <li>Device selection: it picks <code>cuda:0</code> when a GPU is available and falls back to CPU otherwise, and the status line says which one is running.</li>
+          <li>A session dashboard built from the pipeline's own counters: students tracked, flagged violations, a live incident table of the latest 30 entries, and a reset that clears the session.</li>
+          <li>Telegram alerts: each new incident goes out from a background queue thread, with the bot token and chat id read from environment variables. If they are not set it logs the alert locally instead of failing.</li>
+          <li>A signal to the page when an incident lands, so someone watching notices without staring at the table.</li>
+          <li>A switch between the classroom/CCTV case and the single remote-candidate case.</li>
+          <li>Three one-line changes to the shared code: the repeat-incident cooldown for one student went from 2.5 s to 6 s, the output codec from <code>avc1</code> to <code>mp4v</code> so the annotated video writes with OpenCV's own encoder, and the Gradio title.</li>
+        </ul>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">03</span>
+      <h2>How it runs</h2>
+    </div>
+    <div class="prose-lg">
+        <table class="spec">
+          <caption>Pipeline</caption>
+          <tbody>
+            <tr><th scope="row">Capture</th><td>A Raspberry Pi Camera on a Pi Zero 2 W, sending frames over Wi-Fi to a laptop.</td></tr>
+            <tr><th scope="row">Analysis</th><td>The laptop runs the computer vision: YOLOv8n detection, using the COCO cell-phone class as the prohibited-object signal, and YOLOv8n-pose for head pose.</td></tr>
+            <tr><th scope="row">Pose</th><td>Each candidate's posture is compared against a baseline captured for them, so normal writing posture is not treated as looking away.</td></tr>
+            <tr><th scope="row">Smoothing</th><td>An 8-frame median on the pose measurements, so a single noisy frame does not raise a flag.</td></tr>
+            <tr><th scope="row">Tracking</th><td>Incidents attach to a student rather than to a bounding box.</td></tr>
+            <tr><th scope="row">Rules</th><td>Thresholds turn detections into incidents with a timestamp, a severity and a confidence.</td></tr>
+            <tr><th scope="row">Output</th><td>Annotated video, frame snapshots, summary counters, the live dashboard and Telegram alerts.</td></tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="mono">04</span>
+      <h2>Written work</h2>
+    </div>
+    <div class="prose-lg">
+        <p>The report, the long-form portfolio and the presentation poster sit next to the code in the repository under <code>docs/design/</code>. All three are team work: Ahmed Anwar, Omar Mahmoud and me. The poster is the image at the top of this page.</p>
+        <p>The report covers the problem framing, materials and methods, the test plan, results and analysis. Accuracy depends on camera angle and lighting: a rear or high side view degrades pose estimation, and the detector is the small YOLOv8n model, picked for speed on CPU. A larger one would catch more phones in a crowded room.</p>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="pager">
+      <span></span>
+      <a class="next" href="/work/eycc/">
+        <span class="mono">Next project</span>
+        <span class="pg-title">EYCC CTF platform</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="/" aria-label="Yousef Habib, home"><span class="brand-mark">YH</span><span class="brand-name">Yousef Habib</span></a>
+      <p>Software, systems and security. Grade 12 at STEM High School for Boys, 6th of October, Egypt.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/about/">About</a>
+      <a href="/skills/">Skills</a>
+      <a href="/work/">Work</a>
+      <a href="/experience/">Experience</a>
+      <a href="/achievements/">Achievements</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="foot-meta">
+      <span class="mono clock" data-clock>--:-- CAIRO</span>
+      <span>&copy; 2026 Yousef Habib</span>
+      <a class="mono" href="mailto:yousef7abib2008@gmail.com">yousef7abib2008@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/assets/main.js"></script>
+</body>
+</html>
