@@ -67,222 +67,428 @@
   <div class="wrap">
     <p class="page-eyebrow mono"><span class="live" aria-hidden="true"></span>Skills</p>
     <h1 class="page-title">What I have actually used, and where</h1>
-    <p class="page-lede">Not a list of logos. Each line says what I built with it, and links to the project that proves it. The levels describe what I have shipped, not what I have read about.</p>
+    <p class="page-lede">Not a list of logos. Each line says what I built with it and links to the project that proves it. Pick a project below and the rows it proves stay lit.</p>
   </div>
 </section>
 
 <main id="main">
-<section class="block">
+<section class="block block-tight" style="border-top:0">
   <div class="wrap">
     <div class="skill-legend">
-      <div><span class="lvl lvl-1">Built with it</span><span class="legend-note">I designed and shipped something real with it, and I maintain it.</span></div>
-      <div><span class="lvl lvl-2">Used in a project</span><span class="legend-note">It carried a real project to the end.</span></div>
-      <div><span class="lvl lvl-3">Working knowledge</span><span class="legend-note">I can read it, change it and debug it, and I am still learning.</span></div>
-      <div><span class="lvl lvl-4">Exploring</span><span class="legend-note">I have used it and I am not claiming more.</span></div>
+      <div><span class="ticks ticks-4" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lvl-label">Built with it</span><span class="legend-note">I designed and shipped something real with it, and I maintain it.</span></div>
+      <div><span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lvl-label">Used in a project</span><span class="legend-note">It carried a real project to the end.</span></div>
+      <div><span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lvl-label">Working knowledge</span><span class="legend-note">I can read it, change it and debug it, and I am still learning.</span></div>
+      <div><span class="ticks ticks-1" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lvl-label">Exploring</span><span class="legend-note">I have used it and I am not claiming more.</span></div>
     </div>
-    <p class="page-lede" style="max-width:70ch">There are no percentages on this page and no scores out of ten. A number would tell you nothing about whether I can do the work, so each row gives you the evidence instead: the project, the specific part I built, and a link you can check.</p>
   </div>
 </section>
 
-<section class="block">
+<section class="block block-tight">
   <div class="wrap">
-<div class="skill-group">
+    <div class="map-bar">
+      <span class="mono" style="color:var(--accent)">Proof map</span>
+      <span class="map-count" id="map-status">31 skills, eight projects</span>
+    </div>
+    <div class="skill-map" id="skill-map">
+        <button class="map-item" type="button" data-project="aegis" aria-pressed="false"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">AEGIS AI &middot; 7</span></button>
+        <button class="map-item" type="button" data-project="eycc" aria-pressed="false"><span class="map-glyph" aria-hidden="true">710 / 66</span><span class="map-label">EYCC platform &middot; 6</span></button>
+        <button class="map-item" type="button" data-project="flora-byte" aria-pressed="false"><img src="/assets/img/work-greenhouse.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">FloraByte &middot; 4</span></button>
+        <button class="map-item" type="button" data-project="dashboard" aria-pressed="false"><img src="/assets/img/work-dash.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">Dashboard &middot; 4</span></button>
+        <button class="map-item" type="button" data-project="photo-editor" aria-pressed="false"><img src="/assets/img/work-photo.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">Image editor &middot; 1</span></button>
+        <button class="map-item" type="button" data-project="astronomy-club" aria-pressed="false"><img src="/assets/img/work-astro.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">Astronomy Club &middot; 2</span></button>
+        <button class="map-item" type="button" data-project="biology-club" aria-pressed="false"><img src="/assets/img/work-bio.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">Biology Club &middot; 1</span></button>
+        <button class="map-item" type="button" data-project="stem-mentorship" aria-pressed="false"><img src="/assets/img/work-mentor.jpg" width="120" height="75" alt="" loading="lazy" /><span class="map-label">STEM Mentorship &middot; 4</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="block block-tight">
+  <div class="wrap">
+    <div class="skills-body" id="skills-body">
+  <div class="skill-group" data-group-projects="aegis astronomy-club dashboard eycc flora-byte photo-editor">
     <div class="skill-group-head">
       <h2>Languages and markup</h2>
       <p>The ones I write in most days.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">Python</div>
-        <p class="skill-ev">AEGIS's live application and dashboard, the CTFd plugins behind EYCC, and the scripts around both. <a href="/work/aegis/">AEGIS</a> &middot; <a href="/work/eycc/">EYCC</a></p>
-        <span class="lvl lvl-1">Built with it</span>
+      <div class="skill-row" data-level="1" data-projects="aegis eycc">
+        <a class="skill-thumb" href="/work/aegis/" aria-label="AEGIS AI"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Python</div>
+          <p class="skill-ev">AEGIS's live application and dashboard, the CTFd plugins behind EYCC, and the scripts around both.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-1" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Built with it</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">JavaScript</div>
-        <p class="skill-ev">The dashboard, the image editor and the club sites: plain JavaScript, no framework, no build step. <a href="/work/dashboard/">Dashboard</a> &middot; <a href="/work/photo-editor/">Image editor</a></p>
-        <span class="lvl lvl-1">Built with it</span>
+      <div class="skill-row" data-level="1" data-projects="dashboard photo-editor astronomy-club">
+        <a class="skill-thumb" href="/work/dashboard/" aria-label="Dashboard"><img src="/assets/img/work-dash.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">JavaScript</div>
+          <p class="skill-ev">The dashboard, the image editor and the club sites: plain JavaScript, no framework, no build step.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-1" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Built with it</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">HTML and CSS</div>
-        <p class="skill-ev">Every page you are looking at, plus seven other sites: layout, type scale, dark palette, responsive behaviour.</p>
-        <span class="lvl lvl-1">Built with it</span>
+      <div class="skill-row" data-level="1" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><rect x="2" y="3.5" width="12" height="8" rx="1"/><path d="M6 14h4"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">HTML and CSS</div>
+          <p class="skill-ev">Every page you are looking at, plus seven other sites: layout, type scale, dark palette, responsive behaviour.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-1" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Built with it</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">C++ (Arduino)</div>
-        <p class="skill-ev">The FloraByte firmware: sensor reads, threshold comparisons, relay and servo control. <a href="/work/flora-byte/">FloraByte</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="flora-byte">
+        <a class="skill-thumb" href="/work/flora-byte/" aria-label="FloraByte"><img src="/assets/img/work-greenhouse.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">C++ (Arduino)</div>
+          <p class="skill-ev">The FloraByte firmware: sensor reads, threshold comparisons, relay and servo control.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
   </div>
-<div class="skill-group">
+  <div class="skill-group" data-group-projects="stem-mentorship">
     <div class="skill-group-head">
       <h2>Front end</h2>
       <p>Interfaces, mostly built by hand.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">React</div>
-        <p class="skill-ev">In my toolkit for component-based interfaces. The projects published here are mostly plain JavaScript, so this is the one I would want to show more of.</p>
-        <span class="lvl lvl-3">Working knowledge</span>
+      <div class="skill-row" data-level="3" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><rect x="2" y="3.5" width="12" height="8" rx="1"/><path d="M6 14h4"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">React</div>
+          <p class="skill-ev">In my toolkit for component-based interfaces. The projects published here are mostly plain JavaScript, so this is the one I would want to show more of.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Working knowledge</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Next.js</div>
-        <p class="skill-ev">The STEM Mentorship platform: pages, routing and content structure. <a href="/work/stem-mentorship/">STEM Mentorship</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="stem-mentorship">
+        <a class="skill-thumb" href="/work/stem-mentorship/" aria-label="STEM Mentorship"><img src="/assets/img/work-mentor.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Next.js</div>
+          <p class="skill-ev">The STEM Mentorship platform: pages, routing and content structure.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">EJS</div>
-        <p class="skill-ev">Server-side templating on the mentorship platform. <a href="/work/stem-mentorship/">STEM Mentorship</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="stem-mentorship">
+        <a class="skill-thumb" href="/work/stem-mentorship/" aria-label="STEM Mentorship"><img src="/assets/img/work-mentor.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">EJS</div>
+          <p class="skill-ev">Server-side templating on the mentorship platform.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Designing in the browser</div>
-        <p class="skill-ev">I design as I build: type scale, spacing, a dark palette and the mobile breakpoints on every site here.</p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><rect x="2" y="3.5" width="12" height="8" rx="1"/><path d="M6 14h4"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">Designing in the browser</div>
+          <p class="skill-ev">I design as I build: type scale, spacing, a dark palette and the mobile breakpoints on every site here.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
   </div>
-<div class="skill-group">
+  <div class="skill-group" data-group-projects="aegis dashboard eycc stem-mentorship">
     <div class="skill-group-head">
       <h2>Back end and data</h2>
       <p>Where the state lives.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">Node.js</div>
-        <p class="skill-ev">The runtime under the mentorship platform's server-side pages. <a href="/work/stem-mentorship/">STEM Mentorship</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="stem-mentorship">
+        <a class="skill-thumb" href="/work/stem-mentorship/" aria-label="STEM Mentorship"><img src="/assets/img/work-mentor.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Node.js</div>
+          <p class="skill-ev">The runtime under the mentorship platform's server-side pages.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">MongoDB</div>
-        <p class="skill-ev">The database behind the mentorship platform. <a href="/work/stem-mentorship/">STEM Mentorship</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="stem-mentorship">
+        <a class="skill-thumb" href="/work/stem-mentorship/" aria-label="STEM Mentorship"><img src="/assets/img/work-mentor.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">MongoDB</div>
+          <p class="skill-ev">The database behind the mentorship platform.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">REST APIs and JSON</div>
-        <p class="skill-ev">The dashboard's posts module reads a public API; the AEGIS dashboard renders the pipeline's state in the browser. <a href="/work/dashboard/">Dashboard</a></p>
-        <span class="lvl lvl-3">Working knowledge</span>
+      <div class="skill-row" data-level="3" data-projects="dashboard aegis">
+        <a class="skill-thumb" href="/work/dashboard/" aria-label="Dashboard"><img src="/assets/img/work-dash.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">REST APIs and JSON</div>
+          <p class="skill-ev">The dashboard's posts module reads a public API; the AEGIS dashboard renders the pipeline's state in the browser.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Working knowledge</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Sign-in and account flows</div>
-        <p class="skill-ev">Sign-in and session handling in the dashboard, and the email and password-reset workflows that kept locking people out of the competition platform. <a href="/work/eycc/">EYCC</a></p>
-        <span class="lvl lvl-3">Working knowledge</span>
+      <div class="skill-row" data-level="3" data-projects="dashboard eycc">
+        <a class="skill-thumb" href="/work/dashboard/" aria-label="Dashboard"><img src="/assets/img/work-dash.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Sign-in and account flows</div>
+          <p class="skill-ev">Sign-in and session handling in the dashboard, and the email and password-reset workflows that kept locking people out of the competition platform.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Working knowledge</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Client-side state</div>
-        <p class="skill-ev">The dashboard keeps its whole workspace in the browser and writes every edit back to storage. <a href="/work/dashboard/">Dashboard</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="dashboard">
+        <a class="skill-thumb" href="/work/dashboard/" aria-label="Dashboard"><img src="/assets/img/work-dash.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Client-side state</div>
+          <p class="skill-ev">The dashboard keeps its whole workspace in the browser and writes every edit back to storage.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
   </div>
-<div class="skill-group">
+  <div class="skill-group" data-group-projects="eycc">
     <div class="skill-group-head">
       <h2>Security and systems</h2>
       <p>The layer I came in through.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">CTFd</div>
-        <p class="skill-ev">The platform behind EYCC: themes, scoring behaviour, plugins, deployment and live troubleshooting during the event. <a href="/work/eycc/">EYCC</a></p>
-        <span class="lvl lvl-1">Built with it</span>
+      <div class="skill-row" data-level="1" data-projects="eycc">
+        <a class="skill-thumb" href="/work/eycc/" aria-label="EYCC platform"><span class="map-glyph" aria-hidden="true">710</span></a>
+        <div class="skill-main">
+          <div class="skill-name">CTFd</div>
+          <p class="skill-ev">The platform behind EYCC: themes, scoring behaviour, plugins, deployment and live troubleshooting during the event.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-1" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Built with it</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">CTF challenge design</div>
-        <p class="skill-ev">Helped develop and organise seventy challenges for EYCC, and wrote two CTF challenges plus three competitive-programming challenges for the CyberCrime workshop. <a href="/work/eycc/">EYCC</a> &middot; <a href="/experience/">Experience</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="eycc">
+        <a class="skill-thumb" href="/work/eycc/" aria-label="EYCC platform"><span class="map-glyph" aria-hidden="true">710</span></a>
+        <div class="skill-main">
+          <div class="skill-name">CTF challenge design</div>
+          <p class="skill-ev">Helped develop and organise seventy challenges for EYCC, and wrote two CTF challenges plus three competitive-programming challenges for the CyberCrime workshop.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Vulnerable web apps</div>
-        <p class="skill-ev">Small deliberately broken applications I wrote as CTF challenges, including stored and reflected cross-site scripting. <a href="https://github.com/youse7abib/NU_storedxss" target="_blank" rel="noopener noreferrer">Stored XSS</a> &middot; <a href="https://github.com/youse7abib/NU_reflected" target="_blank" rel="noopener noreferrer">Reflected XSS</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2 13 4v5c0 3-2.6 4.6-5 5-2.4-.4-5-2-5-5V4z"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">Vulnerable web apps</div>
+          <p class="skill-ev">Small deliberately broken applications I wrote as CTF challenges, including stored and reflected cross-site scripting. <a href="https://github.com/youse7abib/NU_storedxss" target="_blank" rel="noopener noreferrer">Stored XSS</a> &middot; <a href="https://github.com/youse7abib/NU_reflected" target="_blank" rel="noopener noreferrer">Reflected XSS</a></p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Linux</div>
-        <p class="skill-ev">My working environment, and the environment the competition platform was deployed into. <a href="/work/eycc/">EYCC</a></p>
-        <span class="lvl lvl-3">Working knowledge</span>
+      <div class="skill-row" data-level="3" data-projects="eycc">
+        <a class="skill-thumb" href="/work/eycc/" aria-label="EYCC platform"><span class="map-glyph" aria-hidden="true">710</span></a>
+        <div class="skill-main">
+          <div class="skill-name">Linux</div>
+          <p class="skill-ev">My working environment, and the environment the competition platform was deployed into.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Working knowledge</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Docker</div>
-        <p class="skill-ev">Used to run and deploy services for the competition platform. <a href="/work/eycc/">EYCC</a></p>
-        <span class="lvl lvl-3">Working knowledge</span>
+      <div class="skill-row" data-level="3" data-projects="eycc">
+        <a class="skill-thumb" href="/work/eycc/" aria-label="EYCC platform"><span class="map-glyph" aria-hidden="true">710</span></a>
+        <div class="skill-main">
+          <div class="skill-name">Docker</div>
+          <p class="skill-ev">Used to run and deploy services for the competition platform.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Working knowledge</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Kali Linux</div>
-        <p class="skill-ev">Tooling for CTF work and basic penetration-testing practice.</p>
-        <span class="lvl lvl-4">Exploring</span>
+      <div class="skill-row" data-level="4" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><rect x="2" y="3" width="12" height="10" rx="1"/><path d="M5 7l2 2-2 2M9.5 11h2"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">Kali Linux</div>
+          <p class="skill-ev">Tooling for CTF work and basic penetration-testing practice.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-4" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Exploring</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">OSINT and cryptography fundamentals</div>
-        <p class="skill-ev">Fundamentals picked up from security work and CTF practice, not a specialism.</p>
-        <span class="lvl lvl-4">Exploring</span>
+      <div class="skill-row" data-level="4" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2 13 4v5c0 3-2.6 4.6-5 5-2.4-.4-5-2-5-5V4z"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">OSINT and cryptography fundamentals</div>
+          <p class="skill-ev">Fundamentals picked up from security work and CTF practice, not a specialism.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-4" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Exploring</span>
+        </div>
       </div>
   </div>
-<div class="skill-group">
+  <div class="skill-group" data-group-projects="aegis">
     <div class="skill-group-head">
       <h2>AI and computer vision</h2>
       <p>Applied, not research.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">YOLOv8</div>
-        <p class="skill-ev">Detection and pose models running in the AEGIS pipeline. The pipeline itself is upstream work that I run and extend. <a href="/work/aegis/">AEGIS</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="aegis">
+        <a class="skill-thumb" href="/work/aegis/" aria-label="AEGIS AI"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">YOLOv8</div>
+          <p class="skill-ev">Detection and pose models running in the AEGIS pipeline. The pipeline itself is upstream work that I run and extend.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">OpenCV</div>
-        <p class="skill-ev">Frame handling and annotated video output in AEGIS. <a href="/work/aegis/">AEGIS</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="aegis">
+        <a class="skill-thumb" href="/work/aegis/" aria-label="AEGIS AI"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">OpenCV</div>
+          <p class="skill-ev">Frame handling and annotated video output in AEGIS.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Pose analysis</div>
-        <p class="skill-ev">Head pose compared against a baseline captured per candidate, smoothed over eight frames so one bad frame does not raise a flag. <a href="/work/aegis/">AEGIS</a></p>
-        <span class="lvl lvl-3">Working knowledge</span>
+      <div class="skill-row" data-level="3" data-projects="aegis">
+        <a class="skill-thumb" href="/work/aegis/" aria-label="AEGIS AI"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Pose analysis</div>
+          <p class="skill-ev">Head pose compared against a baseline captured per candidate, smoothed over eight frames so one bad frame does not raise a flag.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-3" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Working knowledge</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Gradio</div>
-        <p class="skill-ev">The upload-and-run interface for AEGIS batch mode. <a href="/work/aegis/">AEGIS</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="aegis">
+        <a class="skill-thumb" href="/work/aegis/" aria-label="AEGIS AI"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Gradio</div>
+          <p class="skill-ev">The upload-and-run interface for AEGIS batch mode.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
   </div>
-<div class="skill-group">
+  <div class="skill-group" data-group-projects="aegis flora-byte">
     <div class="skill-group-head">
       <h2>Hardware and embedded</h2>
       <p>Software that ends in a motor turning.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">Raspberry Pi</div>
-        <p class="skill-ev">A Pi Zero 2 W with a camera in the AEGIS prototype, sending frames to a laptop over Wi-Fi. <a href="/work/aegis/">AEGIS</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="aegis">
+        <a class="skill-thumb" href="/work/aegis/" aria-label="AEGIS AI"><img src="/assets/img/work-aegis.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Raspberry Pi</div>
+          <p class="skill-ev">A Pi Zero 2 W with a camera in the AEGIS prototype, sending frames to a laptop over Wi-Fi.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Arduino and ESP-class boards</div>
-        <p class="skill-ev">FloraByte runs on an Arduino UNO compatible board; the written report describes an ESP-32 with a Wi-Fi dashboard. <a href="/work/flora-byte/">FloraByte</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="flora-byte">
+        <a class="skill-thumb" href="/work/flora-byte/" aria-label="FloraByte"><img src="/assets/img/work-greenhouse.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Arduino and ESP-class boards</div>
+          <p class="skill-ev">FloraByte runs on an Arduino UNO compatible board; the written report describes an ESP-32 with a Wi-Fi dashboard.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Sensors and actuators</div>
-        <p class="skill-ev">DHT22, an analog soil probe, an LDR, a four-channel relay module, a 12 V pump and fan, and a servo for the shade. <a href="/work/flora-byte/">FloraByte</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="flora-byte">
+        <a class="skill-thumb" href="/work/flora-byte/" aria-label="FloraByte"><img src="/assets/img/work-greenhouse.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Sensors and actuators</div>
+          <p class="skill-ev">DHT22, an analog soil probe, an LDR, a four-channel relay module, a 12 V pump and fan, and a servo for the shade.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Wiring and hardware-software integration</div>
-        <p class="skill-ev">Getting sensors, relays and a display to agree with the code, which is where most of the debugging happened. <a href="/work/flora-byte/">FloraByte</a></p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="flora-byte">
+        <a class="skill-thumb" href="/work/flora-byte/" aria-label="FloraByte"><img src="/assets/img/work-greenhouse.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Wiring and hardware-software integration</div>
+          <p class="skill-ev">Getting sensors, relays and a display to agree with the code, which is where most of the debugging happened.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
   </div>
-<div class="skill-group">
+  <div class="skill-group" data-group-projects="astronomy-club biology-club">
     <div class="skill-group-head">
       <h2>Shipping and tooling</h2>
       <p>How the work gets out the door.</p>
     </div>
-      <div class="skill-row">
-        <div class="skill-name">Git and GitHub</div>
-        <p class="skill-ev">Every project here is a repository. Pages and Vercel serve the live versions, and the commit history is public.</p>
-        <span class="lvl lvl-1">Built with it</span>
+      <div class="skill-row" data-level="1" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="4.5" cy="4" r="1.6"/><circle cx="4.5" cy="12" r="1.6"/><circle cx="11.5" cy="6" r="1.6"/><path d="M4.5 5.6v4.8M4.5 8h4.2a1.8 1.8 0 0 0 1.8-1.8"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">Git and GitHub</div>
+          <p class="skill-ev">Every project here is a repository. Pages and Vercel serve the live versions, and the commit history is public.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-1" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Built with it</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Static deployment</div>
-        <p class="skill-ev">GitHub Pages and Vercel: custom domains, HTTPS, base paths and the build step each site needs.</p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="astronomy-club biology-club">
+        <a class="skill-thumb" href="/work/astronomy-club/" aria-label="Astronomy Club"><img src="/assets/img/work-astro.jpg" width="120" height="75" alt="" loading="lazy" /></a>
+        <div class="skill-main">
+          <div class="skill-name">Static deployment</div>
+          <p class="skill-ev">GitHub Pages and Vercel: custom domains, HTTPS, base paths and the build step each site needs.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
-      <div class="skill-row">
-        <div class="skill-name">Writing it down</div>
-        <p class="skill-ev">A README with the run steps on the projects I maintain, because a project nobody can run is a dead project.</p>
-        <span class="lvl lvl-2">Used in a project</span>
+      <div class="skill-row" data-level="2" data-projects="">
+        <span class="skill-thumb is-glyph" aria-hidden="true"><svg viewBox="0 0 16 16"><rect x="2.5" y="4" width="11" height="8" rx="1"/><path d="M2.5 7h11"/></svg></span>
+        <div class="skill-main">
+          <div class="skill-name">Writing it down</div>
+          <p class="skill-ev">A README with the run steps on the projects I maintain, because a project nobody can run is a dead project.</p>
+        </div>
+        <div class="skill-lvl">
+          <span class="ticks ticks-2" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="lvl-label">Used in a project</span>
+        </div>
       </div>
   </div>
+    </div>
   </div>
 </section>
 
@@ -302,12 +508,12 @@
       </div>
       <aside class="side">
         <div class="side-box">
-          <h3>How to read a level</h3>
+          <h3>What a tick means</h3>
           <dl>
-            <div><dt>Built</dt><dd>I designed and shipped it, and I maintain it.</dd></div>
-            <div><dt>Used</dt><dd>It carried a real project, with someone else's code involved or not.</dd></div>
-            <div><dt>Working</dt><dd>I can read it, change it and debug it without help.</dd></div>
-            <div><dt>Exploring</dt><dd>I have used it and I am still learning it.</dd></div>
+            <div><dt>Four</dt><dd>I designed and shipped it, and I maintain it.</dd></div>
+            <div><dt>Three</dt><dd>It carried a real project to the end.</dd></div>
+            <div><dt>Two</dt><dd>I can read it, change it and debug it.</dd></div>
+            <div><dt>One</dt><dd>I have used it and I am still learning.</dd></div>
           </dl>
         </div>
       </aside>

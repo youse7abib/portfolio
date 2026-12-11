@@ -525,3 +525,125 @@ a.pcard{color:inherit}
 .skill-group-head{flex-direction:column;align-items:flex-start;gap:7px;margin-bottom:20px}
 @media (max-width:960px){.skill-legend{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.skill-legend{grid-template-columns:1fr}}
+
+/* ================================================================== */
+/* pass 2: density, craft, diagrams                                    */
+/* ================================================================== */
+.page-head{padding:clamp(82px,9.5vh,104px) 0 clamp(20px,2.4vw,30px)}
+.page-eyebrow{margin-bottom:14px}
+.page-title{font-size:clamp(30px,4.6vw,56px);letter-spacing:-.038em;max-width:24ch}
+.page-lede{margin-top:15px;font-size:clamp(14.5px,1.05vw,16.5px);max-width:58ch;line-height:1.58}
+.block{padding:clamp(30px,3.6vw,52px) 0}
+.block-head{margin-bottom:clamp(16px,2vw,26px)}
+.block-head h2{font-size:clamp(20px,2.1vw,27px)}
+.crumbs{padding-top:clamp(74px,9vh,96px)}
+
+/* scroll progress */
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--accent);z-index:30;opacity:.85;transition:width .1s linear}
+
+/* --- skills: proof map --- */
+.map-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:16px}
+.map-count{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.skill-map{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.map-item{
+  display:flex;flex-direction:column;gap:7px;padding:0;border:1px solid var(--line);border-radius:3px;
+  background:none;cursor:pointer;overflow:hidden;text-align:left;transition:border-color .25s,transform .25s,background .25s;
+  font-family:var(--font-mono, monospace);
+}
+.map-item img,.map-item .map-glyph{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;display:block;filter:saturate(.85) brightness(.82);transition:filter .3s}
+.map-item span{display:block;padding:0 8px 8px;font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);line-height:1.3}
+.map-item:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.map-item:hover img{filter:saturate(1) brightness(.95)}
+.map-item[aria-pressed="true"]{border-color:var(--accent);background:rgba(169,240,95,.06)}
+.map-item[aria-pressed="true"] span{color:var(--accent)}
+.map-item[aria-pressed="true"] img{filter:saturate(1) brightness(1)}
+
+/* --- skills: rows --- */
+.skill-row{
+  display:grid;grid-template-columns:52px minmax(0,1fr) 132px;gap:clamp(12px,1.8vw,22px);
+  padding:14px 10px 14px 0;border-top:1px solid var(--line);align-items:center;
+  transition:background .25s,border-color .25s,opacity .3s,transform .3s;
+}
+.skill-row:first-of-type{border-top:0}
+.skill-row:hover{background:linear-gradient(90deg,rgba(169,240,95,.045),transparent 62%)}
+.skill-thumb{position:relative;width:52px;height:40px;border:1px solid var(--line);border-radius:2px;overflow:hidden;display:grid;place-items:center;background:#0b100e;transition:border-color .25s}
+.skill-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;filter:saturate(.8) brightness(.8);transition:filter .3s,transform .5s}
+.skill-row:hover .skill-thumb{border-color:rgba(169,240,95,.45)}
+.skill-row:hover .skill-thumb img{filter:saturate(1) brightness(.98);transform:scale(1.06)}
+.skill-thumb svg{width:18px;height:18px;fill:none;stroke:var(--faint);stroke-width:1.2;transition:stroke .25s}
+.skill-row:hover .skill-thumb svg{stroke:var(--accent)}
+.skill-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.skill-name{font-size:clamp(14px,1.15vw,15.5px);color:var(--ink);line-height:1.3;font-weight:500;letter-spacing:-.01em}
+.skill-row[data-level="3"] .skill-name{font-weight:400;color:var(--ink-2)}
+.skill-row[data-level="4"] .skill-name{font-weight:400;color:var(--dim)}
+.skill-ev{color:var(--dim);font-size:12.8px;line-height:1.55;max-width:78ch}
+.skill-ev a{color:var(--ink-2);border-bottom:1px solid var(--line-2)}
+.skill-ev a:hover{color:var(--accent);border-color:var(--accent)}
+.skill-lvl{display:flex;flex-direction:column;align-items:flex-start;gap:6px;justify-self:end;text-align:right}
+.ticks{display:flex;gap:3px}
+.ticks i{width:16px;height:3px;border-radius:1px;background:rgba(233,236,231,.13)}
+.ticks-4 i{background:var(--accent)}
+.ticks-3 i:nth-child(-n+3){background:rgba(169,240,95,.55)}
+.ticks-2 i:nth-child(-n+2){background:rgba(233,236,231,.4)}
+.ticks-1 i:nth-child(-n+1){background:rgba(233,236,231,.26)}
+.lvl-label{font-family:var(--mono);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint)}
+.skill-row[data-level="1"] .lvl-label{color:var(--accent)}
+.skill-row[data-level="2"] .lvl-label{color:rgba(169,240,95,.72)}
+.skills-body.is-filtering .skill-row{opacity:.28}
+.skills-body.is-filtering .skill-row.is-hit{opacity:1}
+.skill-group.is-empty{display:none}
+
+/* --- diagrams --- */
+.diagram{margin:6px 0 2px;border:1px solid var(--line);border-radius:3px;background:
+  radial-gradient(120% 140% at 20% 0%,rgba(169,240,95,.05),transparent 60%),linear-gradient(180deg,rgba(12,16,14,.7),rgba(9,12,10,.7));
+  padding:clamp(14px,2vw,24px);overflow:hidden}
+.diagram svg{width:100%;height:auto;display:block}
+.diagram figcaption{margin-top:12px;font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.dg-box{fill:rgba(169,240,95,.05);stroke:rgba(233,236,231,.18);stroke-width:1;transition:stroke .3s}
+.dg-box-accent{fill:rgba(169,240,95,.1);stroke:rgba(169,240,95,.5);stroke-width:1}
+.dg-line{stroke:rgba(233,236,231,.26);stroke-width:1;fill:none}
+.dg-line-accent{stroke:var(--accent);stroke-width:1;fill:none;opacity:.8}
+.dg-t{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;fill:var(--ink-2)}
+.dg-t-dim{font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;fill:var(--faint)}
+.dg-t-big{font-family:var(--font-sans,sans-serif);font-size:17px;font-weight:500;fill:var(--ink);letter-spacing:-.02em}
+
+/* --- small media on text pages --- */
+.thumb-row{display:flex;align-items:center;gap:10px;margin-top:14px}
+.thumb-row img{width:64px;height:44px;object-fit:cover;object-position:top center;border:1px solid var(--line);border-radius:2px;filter:saturate(.85) brightness(.88)}
+.thumb-row .mono{font-size:9px;letter-spacing:.14em;color:var(--faint)}
+.side-portrait{margin:0}
+.side-portrait img{width:100%;height:auto;border:1px solid var(--line);border-radius:3px;filter:saturate(.9) contrast(1.02) brightness(.95)}
+.side-portrait figcaption{margin-top:8px;font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+
+/* --- section rule that draws in --- */
+.block-head{position:relative}
+.block-head::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:1px;background:linear-gradient(90deg,rgba(169,240,95,.45),transparent 42%);transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.block-head.in::after{transform:scaleX(1)}
+
+@media (max-width:1080px){.skill-map{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:960px){
+  .skill-row{grid-template-columns:52px minmax(0,1fr);gap:10px 14px}
+  .skill-lvl{grid-column:2;flex-direction:row;align-items:center;justify-self:start;gap:10px;margin-top:2px}
+}
+@media (max-width:640px){
+  .skill-map{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .page-title{font-size:clamp(27px,8vw,38px)}
+  .diagram{padding:12px}
+}
+
+/* proof-map glyph (projects without a screenshot) */
+.map-glyph{display:grid;place-items:center;width:100%;aspect-ratio:16/10;font-family:var(--mono);
+  font-size:11px;letter-spacing:.14em;color:var(--accent);background:rgba(169,240,95,.07);
+  border-bottom:1px solid rgba(169,240,95,.16)}
+.skill-thumb .map-glyph{aspect-ratio:auto;height:100%;font-size:9px;border-bottom:0;background:rgba(169,240,95,.08)}
+.skill-legend .ticks{margin-bottom:2px}
+
+.block-tight{padding:clamp(16px,2vw,24px) 0}
+.map-item .map-label{display:block;padding:0 8px 8px;font-family:var(--mono);font-size:8.5px;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--dim);line-height:1.3}
+.map-item[aria-pressed="true"] .map-label{color:var(--accent)}
+.map-item .map-glyph{font-size:12px;letter-spacing:.12em}
+
+.skill-thumb.is-glyph{background:linear-gradient(180deg,rgba(169,240,95,.05),rgba(169,240,95,.015))}
+.skill-thumb.is-glyph svg{stroke:rgba(169,240,95,.55)}
+.skill-row:hover .skill-thumb.is-glyph svg{stroke:var(--accent)}

@@ -436,3 +436,83 @@ if (canvas) {
     console.warn('scene unavailable', err);
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* pass 2: proof map, diagram draw-in, progress, counting numbers      */
+/* ------------------------------------------------------------------ */
+const mapEl = document.getElementById('skill-map');
+const skillsBody = document.getElementById('skills-body');
+const mapStatus = document.getElementById('map-status');
+if (mapEl && skillsBody) {
+  const buttons = [...mapEl.querySelectorAll('.map-item')];
+  const rows = [...skillsBody.querySelectorAll('.skill-row')];
+  const groups = [...skillsBody.querySelectorAll('.skill-group')];
+  const total = rows.length;
+  const labelFor = (btn) => btn.textContent.trim().split('·')[0].trim();
+  const reset = () => {
+    buttons.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    skillsBody.classList.remove('is-filtering');
+    rows.forEach((r) => r.classList.remove('is-hit'));
+    groups.forEach((g) => g.classList.remove('is-empty'));
+    if (mapStatus) mapStatus.textContent = total + ' skills, eight projects';
+  };
+  const apply = (slug, label) => {
+    skillsBody.classList.add('is-filtering');
+    let hit = 0;
+    rows.forEach((r) => {
+      const on = (r.dataset.projects || '').split(' ').indexOf(slug) > -1;
+      r.classList.toggle('is-hit', on);
+      if (on) hit += 1;
+    });
+    groups.forEach((g) => g.classList.toggle('is-empty', !g.querySelector('.skill-row.is-hit')));
+    if (mapStatus) mapStatus.textContent = hit + ' skills proved by ' + label;
+  };
+  buttons.forEach((btn) => {
+    const slug = btn.dataset.project;
+    const label = labelFor(btn);
+    const pinned = () => btn.getAttribute('aria-pressed') === 'true';
+    btn.addEventListener('mouseenter', () => apply(slug, label));
+    btn.addEventListener('focus', () => apply(slug, label));
+    btn.addEventListener('mouseleave', () => { if (!pinned()) reset(); });
+    btn.addEventListener('blur', () => { if (!pinned()) reset(); });
+    btn.addEventListener('click', () => {
+      const wasOn = pinned();
+      buttons.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+      if (wasOn) { reset(); } else { btn.setAttribute('aria-pressed', 'true'); apply(slug, label); }
+    });
+  });
+}
+
+const bar = document.createElement('div');
+bar.className = 'progress';
+document.body.appendChild(bar);
+const onProgress = () => {
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  bar.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + '%' : '0';
+};
+onProgress();
+window.addEventListener('scroll', onProgress, { passive: true });
+window.addEventListener('resize', onProgress);
+
+if (!reduce) {
+  const counters = document.querySelectorAll('.numrow .num, .band-in .num');
+  const run = (el) => {
+    const raw = el.textContent.trim();
+    if (!/^\d+$/.test(raw)) return;
+    const end = parseInt(raw, 10);
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / 850);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(end * eased));
+      if (t < 1) requestAnimationFrame(tick); else el.textContent = raw;
+    };
+    requestAnimationFrame(tick);
+  };
+  if ('IntersectionObserver' in window) {
+    const cObs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { run(e.target); cObs.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    counters.forEach((c) => cObs.observe(c));
+  }
+}

@@ -84,6 +84,14 @@
 </figure>
   </div>
 </section>
+<section class="block">
+  <div class="wrap">
+    <figure class="diagram">
+      <svg viewBox="0 0 880 226" role="img" aria-label="Pipeline: a camera on a Raspberry Pi sends frames over Wi-Fi to a laptop that runs detection, pose and tracking, then a rules engine turns detections into incidents that reach the dashboard and Telegram."><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="rgba(233,236,231,.5)"/></marker></defs><rect class="dg-box" x="6" y="40" width="168" height="62" rx="3"/><text class="dg-t" x="19" y="68.0">Camera</text><text class="dg-t-dim" x="19" y="84.0">Pi Zero 2 W</text><rect class="dg-box" x="200" y="40" width="138" height="62" rx="3"/><text class="dg-t" x="213" y="68.0">Wi-Fi</text><text class="dg-t-dim" x="213" y="84.0">frames to laptop</text><rect class="dg-box" x="364" y="40" width="224" height="62" rx="3"/><text class="dg-t" x="377" y="68.0">Laptop</text><text class="dg-t-dim" x="377" y="84.0">YOLOv8n, pose, tracking</text><rect class="dg-box-accent" x="614" y="40" width="260" height="62" rx="3"/><text class="dg-t" x="627" y="68.0">Rules engine</text><text class="dg-t-dim" x="627" y="84.0">timestamp, severity, confidence</text><path class="dg-line" d="M174 71 L198 71" marker-end="url(#ah)"/><path class="dg-line" d="M338 71 L362 71" marker-end="url(#ah)"/><path class="dg-line" d="M588 71 L612 71" marker-end="url(#ah)"/><rect class="dg-box" x="614" y="152" width="124" height="52" rx="3"/><text class="dg-t" x="627" y="175.0">Dashboard</text><text class="dg-t-dim" x="627" y="191.0">live session</text><rect class="dg-box" x="750" y="152" width="124" height="52" rx="3"/><text class="dg-t" x="763" y="175.0">Telegram</text><text class="dg-t-dim" x="763" y="191.0">alerts</text><path class="dg-line-accent" d="M700 102 L676 150" marker-end="url(#ah)"/><path class="dg-line-accent" d="M760 102 L812 150" marker-end="url(#ah)"/><text class="dg-t-dim" x="6" y="126">capture</text><text class="dg-t-dim" x="200" y="126">transport</text><text class="dg-t-dim" x="364" y="126">analysis</text><text class="dg-t-dim" x="614" y="126">incidents</text></svg>
+      <figcaption>How a frame gets from the camera to an incident</figcaption>
+    </figure>
+  </div>
+</section>
 
 <section class="block">
   <div class="wrap">
